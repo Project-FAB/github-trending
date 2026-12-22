@@ -1,28 +1,17 @@
 {
-  "updatedAt": "2026-12-20T23:12:16.187Z",
+  "updatedAt": "2026-12-22T01:59:51.530Z",
   "periods": {
     "daily": [
       {
-        "owner": "google",
-        "name": "GNM",
-        "url": "https://github.com/google/GNM",
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "owner": "sickn33",
+        "name": "agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 4145,
-        "forks": 382,
-        "starsGained": 1241
-      },
-      {
-        "owner": "HiveForensics-AI",
-        "name": "knolo-core",
-        "url": "https://github.com/HiveForensics-AI/knolo-core",
-        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-        "language": "JavaScript",
-        "languageColor": "#f1e05a",
-        "stars": 773,
-        "forks": 313,
-        "starsGained": 326
+        "stars": 53459,
+        "forks": 7703,
+        "starsGained": 753
       },
       {
         "owner": "Leonxlnx",
@@ -31,97 +20,20 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 6783,
-        "forks": 450,
-        "starsGained": 1368
+        "stars": 8984,
+        "forks": 579,
+        "starsGained": 1926
       },
       {
-        "owner": "ag-ui-protocol",
-        "name": "ag-ui",
-        "url": "https://github.com/ag-ui-protocol/ag-ui",
-        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 23316,
-        "forks": 2062,
-        "starsGained": 91
-      },
-      {
-        "owner": "1jehuang",
-        "name": "jcode",
-        "url": "https://github.com/1jehuang/jcode",
-        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "language": "Rust",
-        "languageColor": "#dea584",
-        "stars": 23036,
-        "forks": 2727,
-        "starsGained": 180
-      },
-      {
-        "owner": "antirez",
-        "name": "ds4",
-        "url": "https://github.com/antirez/ds4",
-        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-        "language": "C",
-        "languageColor": "#555555",
-        "stars": 25040,
-        "forks": 2458,
-        "starsGained": 202
-      },
-      {
-        "owner": "sickn33",
-        "name": "agentic-awesome-skills",
-        "url": "https://github.com/sickn33/agentic-awesome-skills",
-        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "owner": "google",
+        "name": "GNM",
+        "url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 52732,
-        "forks": 7645,
-        "starsGained": 613
-      },
-      {
-        "owner": "google-research",
-        "name": "harness2",
-        "url": "https://github.com/google-research/harness2",
-        "description": null,
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 30868,
-        "forks": 3075,
-        "starsGained": 357
-      },
-      {
-        "owner": "SnailSploit",
-        "name": "Claude-Red",
-        "url": "https://github.com/SnailSploit/Claude-Red",
-        "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 12931,
-        "forks": 1840,
-        "starsGained": 191
-      },
-      {
-        "owner": "fastrepl",
-        "name": "anarlog",
-        "url": "https://github.com/fastrepl/anarlog",
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "languageColor": "#dea584",
-        "stars": 11732,
-        "forks": 939,
-        "starsGained": 532
-      },
-      {
-        "owner": "immich-app",
-        "name": "immich",
-        "url": "https://github.com/immich-app/immich",
-        "description": "High performance self-hosted photo and video management solution.",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 122932,
-        "forks": 7979,
-        "starsGained": 684
+        "stars": 6776,
+        "forks": 596,
+        "starsGained": 1839
       },
       {
         "owner": "openhackai",
@@ -130,20 +42,9 @@
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 2879,
-        "forks": 536,
-        "starsGained": 512
-      },
-      {
-        "owner": "ZigZagBoi1",
-        "name": "V14.00-v14.23-Research",
-        "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-        "language": "Assembly",
-        "languageColor": "#6E4C13",
-        "stars": 920,
-        "forks": 177,
-        "starsGained": 42
+        "stars": 4138,
+        "forks": 671,
+        "starsGained": 1134
       },
       {
         "owner": "debpalash",
@@ -152,9 +53,130 @@
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 131413,
-        "forks": 14807,
-        "starsGained": 656
+        "stars": 133232,
+        "forks": 14976,
+        "starsGained": 1640
+      },
+      {
+        "owner": "fastrepl",
+        "name": "anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 12592,
+        "forks": 972,
+        "starsGained": 793
+      },
+      {
+        "owner": "HKUDS",
+        "name": "Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 41749,
+        "forks": 6701,
+        "starsGained": 311
+      },
+      {
+        "owner": "NVIDIA",
+        "name": "garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 11930,
+        "forks": 1828,
+        "starsGained": 678
+      },
+      {
+        "owner": "scenario-labs",
+        "name": "skills",
+        "url": "https://github.com/scenario-labs/skills",
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 5720,
+        "forks": 543,
+        "starsGained": 115
+      },
+      {
+        "owner": "affaan-m",
+        "name": "ECC",
+        "url": "https://github.com/affaan-m/ECC",
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 326344,
+        "forks": 47662,
+        "starsGained": 616
+      },
+      {
+        "owner": "1jehuang",
+        "name": "jcode",
+        "url": "https://github.com/1jehuang/jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 23458,
+        "forks": 2761,
+        "starsGained": 442
+      },
+      {
+        "owner": "HuskerMinion",
+        "name": "techo5",
+        "url": "https://github.com/HuskerMinion/techo5",
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "language": "Go",
+        "languageColor": "#00ADD8",
+        "stars": 1750,
+        "forks": 227,
+        "starsGained": 159
+      },
+      {
+        "owner": "HiveForensics-AI",
+        "name": "knolo-core",
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 1211,
+        "forks": 365,
+        "starsGained": 471
+      },
+      {
+        "owner": "deepseek-ai",
+        "name": "3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 11643,
+        "forks": 1267,
+        "starsGained": 396
+      },
+      {
+        "owner": "ZhuLinsen",
+        "name": "daily_stock_analysis",
+        "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+        "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 78186,
+        "forks": 60267,
+        "starsGained": 137
+      },
+      {
+        "owner": "MengTo",
+        "name": "Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "languageColor": "#e34c26",
+        "stars": 12496,
+        "forks": 1357,
+        "starsGained": 505
       }
     ],
     "weekly": [
@@ -165,53 +187,9 @@
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 21068,
-        "forks": 3544,
-        "starsGained": 9188
-      },
-      {
-        "owner": "openai",
-        "name": "plugins",
-        "url": "https://github.com/openai/plugins",
-        "description": "OpenAI Plugins",
-        "language": "JavaScript",
-        "languageColor": "#f1e05a",
-        "stars": 12433,
-        "forks": 1458,
-        "starsGained": 3634
-      },
-      {
-        "owner": "shanraisshan",
-        "name": "claude-code-best-practice",
-        "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "language": "HTML",
-        "languageColor": "#e34c26",
-        "stars": 74418,
-        "forks": 7209,
-        "starsGained": 4166
-      },
-      {
-        "owner": "twobirdsfly",
-        "name": "Hentai-Park",
-        "url": "https://github.com/twobirdsfly/Hentai-Park",
-        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 21010,
-        "forks": 2115,
-        "starsGained": 11441
-      },
-      {
-        "owner": "Ray-lea",
-        "name": "Argus",
-        "url": "https://github.com/Ray-lea/Argus",
-        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-        "language": "Rust",
-        "languageColor": "#dea584",
-        "stars": 29069,
-        "forks": 967,
-        "starsGained": 11610
+        "stars": 21946,
+        "forks": 3691,
+        "starsGained": 8514
       },
       {
         "owner": "Leonxlnx",
@@ -220,31 +198,53 @@
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 6782,
-        "forks": 450,
-        "starsGained": 3162
+        "stars": 8984,
+        "forks": 579,
+        "starsGained": 6203
       },
       {
-        "owner": "mksglu",
-        "name": "context-mode",
-        "url": "https://github.com/mksglu/context-mode",
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "owner": "openai",
+        "name": "plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43213,
-        "forks": 2846,
-        "starsGained": 5515
+        "stars": 12638,
+        "forks": 1481,
+        "starsGained": 3891
       },
       {
-        "owner": "abhinavxd",
-        "name": "libredesk",
-        "url": "https://github.com/abhinavxd/libredesk",
-        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-        "language": "Go",
-        "languageColor": "#00ADD8",
-        "stars": 5581,
-        "forks": 518,
-        "starsGained": 1794
+        "owner": "shanraisshan",
+        "name": "claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "languageColor": "#e34c26",
+        "stars": 74859,
+        "forks": 7245,
+        "starsGained": 4857
+      },
+      {
+        "owner": "twobirdsfly",
+        "name": "Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 23692,
+        "forks": 2328,
+        "starsGained": 9060
+      },
+      {
+        "owner": "Ray-lea",
+        "name": "Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 31147,
+        "forks": 1034,
+        "starsGained": 11237
       },
       {
         "owner": "google-gemini",
@@ -253,53 +253,20 @@
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 7433,
-        "forks": 737,
-        "starsGained": 1508
+        "stars": 7620,
+        "forks": 752,
+        "starsGained": 2247
       },
       {
-        "owner": "magnitudedev",
-        "name": "magnitude",
-        "url": "https://github.com/magnitudedev/magnitude",
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "language": "Rust",
-        "languageColor": "#dea584",
-        "stars": 23371,
-        "forks": 1964,
-        "starsGained": 4755
-      },
-      {
-        "owner": "NousResearch",
-        "name": "hermes-agent",
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "description": "The agent that grows with you",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 274863,
-        "forks": 62834,
-        "starsGained": 3944
-      },
-      {
-        "owner": "langbot-app",
-        "name": "LangBot",
-        "url": "https://github.com/langbot-app/LangBot",
-        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 26299,
-        "forks": 2457,
-        "starsGained": 2531
-      },
-      {
-        "owner": "shiyu-coder",
-        "name": "Kronos",
-        "url": "https://github.com/shiyu-coder/Kronos",
-        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 50389,
-        "forks": 8270,
-        "starsGained": 1443
+        "owner": "deepseek-ai",
+        "name": "3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "languageColor": "#f34b7d",
+        "stars": 11643,
+        "forks": 1267,
+        "starsGained": 830
       },
       {
         "owner": "mattpocock",
@@ -308,20 +275,53 @@
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 353810,
-        "forks": 29980,
-        "starsGained": 7742
+        "stars": 354695,
+        "forks": 30034,
+        "starsGained": 7815
       },
       {
-        "owner": "stablyai",
-        "name": "orca",
-        "url": "https://github.com/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 198770,
-        "forks": 12866,
-        "starsGained": 19157
+        "owner": "magnitudedev",
+        "name": "magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 23896,
+        "forks": 2002,
+        "starsGained": 4335
+      },
+      {
+        "owner": "NousResearch",
+        "name": "hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 275232,
+        "forks": 62955,
+        "starsGained": 3412
+      },
+      {
+        "owner": "horizon-rust",
+        "name": "horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 15591,
+        "forks": 2620,
+        "starsGained": 3261
+      },
+      {
+        "owner": "fastrepl",
+        "name": "anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "languageColor": "#dea584",
+        "stars": 12592,
+        "forks": 972,
+        "starsGained": 2079
       }
     ],
     "monthly": [
@@ -332,20 +332,9 @@
         "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
         "language": "Go",
         "languageColor": "#00ADD8",
-        "stars": 47667,
-        "forks": 17192,
-        "starsGained": 36442
-      },
-      {
-        "owner": "elementalsouls",
-        "name": "Claude-BugHunter",
-        "url": "https://github.com/elementalsouls/Claude-BugHunter",
-        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 39922,
-        "forks": 3669,
-        "starsGained": 28307
+        "stars": 48840,
+        "forks": 17603,
+        "starsGained": 34294
       },
       {
         "owner": "openai",
@@ -354,31 +343,20 @@
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 12433,
-        "forks": 1458,
-        "starsGained": 4307
+        "stars": 12638,
+        "forks": 1481,
+        "starsGained": 4655
       },
       {
-        "owner": "mvanhorn",
-        "name": "last30days-skill",
-        "url": "https://github.com/mvanhorn/last30days-skill",
-        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "owner": "elementalsouls",
+        "name": "Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 86171,
-        "forks": 7819,
-        "starsGained": 15712
-      },
-      {
-        "owner": "stablyai",
-        "name": "orca",
-        "url": "https://github.com/stablyai/orca",
-        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 198771,
-        "forks": 12866,
-        "starsGained": 67271
+        "stars": 40192,
+        "forks": 3501,
+        "starsGained": 25257
       },
       {
         "owner": "p-e-w",
@@ -387,9 +365,31 @@
         "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 48802,
-        "forks": 10746,
-        "starsGained": 6031
+        "stars": 49523,
+        "forks": 11111,
+        "starsGained": 7051
+      },
+      {
+        "owner": "mvanhorn",
+        "name": "last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 86520,
+        "forks": 7698,
+        "starsGained": 15040
+      },
+      {
+        "owner": "stablyai",
+        "name": "orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 202253,
+        "forks": 13115,
+        "starsGained": 70792
       },
       {
         "owner": "pingdotgg",
@@ -398,42 +398,9 @@
         "description": "The best way to control Claude Code, Codex and more from any computer or phone",
         "language": "TypeScript",
         "languageColor": "#3178c6",
-        "stars": 106628,
-        "forks": 17803,
-        "starsGained": 40427
-      },
-      {
-        "owner": "HKUDS",
-        "name": "CLI-Anything",
-        "url": "https://github.com/HKUDS/CLI-Anything",
-        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-        "language": "Python",
-        "languageColor": "#3572A5",
-        "stars": 74974,
-        "forks": 6882,
-        "starsGained": 14808
-      },
-      {
-        "owner": "cursor",
-        "name": "plugins",
-        "url": "https://github.com/cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 26657,
-        "forks": 3049,
-        "starsGained": 9069
-      },
-      {
-        "owner": "google-labs-code",
-        "name": "stitch-skills",
-        "url": "https://github.com/google-labs-code/stitch-skills",
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "language": "TypeScript",
-        "languageColor": "#3178c6",
-        "stars": 18571,
-        "forks": 1812,
-        "starsGained": 8057
+        "stars": 107810,
+        "forks": 17956,
+        "starsGained": 39454
       },
       {
         "owner": "VoltAgent",
@@ -442,9 +409,42 @@
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": null,
         "languageColor": null,
-        "stars": 143297,
-        "forks": 15435,
-        "starsGained": 14999
+        "stars": 143869,
+        "forks": 15469,
+        "starsGained": 15657
+      },
+      {
+        "owner": "HKUDS",
+        "name": "CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "language": "Python",
+        "languageColor": "#3572A5",
+        "stars": 75197,
+        "forks": 6793,
+        "starsGained": 13616
+      },
+      {
+        "owner": "cursor",
+        "name": "plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 26942,
+        "forks": 2933,
+        "starsGained": 9011
+      },
+      {
+        "owner": "google-labs-code",
+        "name": "stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "languageColor": "#3178c6",
+        "stars": 18664,
+        "forks": 1659,
+        "starsGained": 7539
       },
       {
         "owner": "mksglu",
@@ -453,9 +453,20 @@
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "languageColor": "#f1e05a",
-        "stars": 43213,
-        "forks": 2846,
-        "starsGained": 8666
+        "stars": 43696,
+        "forks": 2879,
+        "starsGained": 9475
+      },
+      {
+        "owner": "lemomo-ai",
+        "name": "lemo-opuscar",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar",
+        "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+        "language": "JavaScript",
+        "languageColor": "#f1e05a",
+        "stars": 31694,
+        "forks": 4240,
+        "starsGained": 12331
       },
       {
         "owner": "anthropics",
@@ -464,9 +475,20 @@
         "description": "Public repository for Agent Skills",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 210226,
-        "forks": 24600,
-        "starsGained": 12795
+        "stars": 210596,
+        "forks": 24592,
+        "starsGained": 12731
+      },
+      {
+        "owner": "MengTo",
+        "name": "Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "languageColor": "#e34c26",
+        "stars": 12496,
+        "forks": 1357,
+        "starsGained": 4143
       },
       {
         "owner": "obra",
@@ -475,20 +497,9 @@
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "languageColor": "#89e051",
-        "stars": 341311,
-        "forks": 30362,
-        "starsGained": 21910
-      },
-      {
-        "owner": "MengTo",
-        "name": "Skills",
-        "url": "https://github.com/MengTo/Skills",
-        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-        "language": "HTML",
-        "languageColor": "#e34c26",
-        "stars": 11648,
-        "forks": 1293,
-        "starsGained": 3233
+        "stars": 341869,
+        "forks": 30297,
+        "starsGained": 21084
       },
       {
         "owner": "LadybirdBrowser",
@@ -497,9 +508,9 @@
         "description": "Truly independent web browser",
         "language": "Rust",
         "languageColor": "#dea584",
-        "stars": 72472,
-        "forks": 3497,
-        "starsGained": 5425
+        "stars": 72600,
+        "forks": 3501,
+        "starsGained": 5655
       },
       {
         "owner": "kajisho5",
@@ -508,9 +519,9 @@
         "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
         "language": "Python",
         "languageColor": "#3572A5",
-        "stars": 18120,
-        "forks": 1377,
-        "starsGained": 9770
+        "stars": 18405,
+        "forks": 1385,
+        "starsGained": 9265
       }
     ]
   }
